@@ -1,0 +1,24 @@
+# Zephyr / west build output
+build/
+build_*/
+
+# Host test binaries and objects
+*.o
+*_test
+*_test_san
+*_test_stress
+*_test_sanitize
+*_test_sanitize_stress
+
+# LaTeX build output
+report/*.aux
+report/*.log
+report/*.fls
+report/*.fdb_latexmk
+report/*.out
+report/*.toc
+report/*.pdf
+__pycache__/
+
+# Raw field captures with the real location (never commit)
+report/evidence/private/
