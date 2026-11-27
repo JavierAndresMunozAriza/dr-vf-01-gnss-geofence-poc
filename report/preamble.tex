@@ -1,0 +1,43 @@
+% ==============================================================================
+% Shared preamble of the Engineering Report (Spanish and English versions).
+% Loaded by main_es.tex and main_en.tex after they load babel.
+% Only standard packages, and no \spanishdeactivate: it breaks local builds.
+% ==============================================================================
+
+\usepackage[margin=2.2cm, headheight=15pt]{geometry}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,babel}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{headbg}{HTML}{DCE6F1}
+\definecolor{groupbg}{HTML}{F2F2F2}
+
+% Table with a shaded header row.
+\newcommand{\tablehead}[1]{\rowcolor{headbg}#1}
+
+\setlist{itemsep=2pt, topsep=4pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\renewcommand{\arraystretch}{1.15}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small DR-VF-01 -- Engineering Report}
+\fancyhead[R]{\small \reportrevision}
+\fancyfoot[C]{\small \thepage}
+
+% Numbers and facts that appear in the text come from one file, for both languages.
+\input{data.tex}
